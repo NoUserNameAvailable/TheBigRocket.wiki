@@ -13,12 +13,12 @@ C : argument de consultation
 Le résultat est affiché sur la console.
 
 ##Réserver des places
-Le client utilise la requête suivant : "R 1 4"
-R : argument de réserve ration
-1 : réservation pour le jour, ici 1 pour le jour d’aujourd’hui, 2 pour demain ...
-4 : le nombre de place demandées, ici 4
+Le client utilise la requête suivant : "R 1 4"  
+R : argument de réserve ration  
+1 : réservation pour le jour, ici 1 pour le jour d’aujourd’hui, 2 pour demain ...  
+4 : le nombre de place demandées, ici 4  
 
-Le résultat est alors afficher sur la console, deux possibilités : 
+Le résultat est alors afficher sur la console, deux possibilités :
 * réservation valide et précision des horaires
 * réservation impossible
 
