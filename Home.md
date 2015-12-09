@@ -1,4 +1,5 @@
 Welcome to the TheBigRocket wiki!
 
-#Strcture du projet
+Pages :
+Structure du projet
 
