@@ -1,5 +1,5 @@
 Welcome to the TheBigRocket wiki!
 
-Pages :
-Structure du projet
+Pages :  
+* [Liens/Ressources](https://github.com/NoUserNameAvailable/TheBigRocket/wiki/Ressources)
 
