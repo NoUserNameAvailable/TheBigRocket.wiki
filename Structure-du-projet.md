@@ -24,3 +24,5 @@ Le résultat est alors afficher sur la console, deux possibilités :
 
 
 #Serveur
+Le serveur est utilisé pour répondre aux sollicitations du client.
+Il faut qu'il écoute les communications.
