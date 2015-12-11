@@ -35,7 +35,9 @@ Le serveur s'attend à recevoir : "C 1" (pas besoin d'indiquer le nombre de plac
 Le serveur va créer un fils qui va être chargé de retourner les disponibilités au client.  
 Retour attendu :  
 * le nombre de places disponibles pour la date indiquée
-
+```
+Nombre de places disponibles pour le jour <1> : <45>
+```
 Retour avec erreur :  
 * date inconnue (date<=0 ou date>date_max) 
  
@@ -44,11 +46,11 @@ Le serveur s'attend à recevoir : "R 1 5"
 Le serveur va créer un fils qui va être chargé de réserver les places et de retourner les horaires des fusées réservées pour le client.  
 Retour attendu :  
 * date et heure par fusée et nombre de place
-````
+```
 Places réservées pour le jour 1:
 Fusee 8h : 3 places
 Fusse 12h : 2 places
-````
+```
 Retour avec erreur :  
 * date inconnue (date<=0 ou date>date_max)
 * nombre de places inconnu (nb_place<=0 et nb_place mal formaté) 
