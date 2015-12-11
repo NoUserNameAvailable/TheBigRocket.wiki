@@ -56,5 +56,8 @@ Retour avec erreur :
 * nombre de places inconnu (nb_place<=0 et nb_place mal formaté) 
 * pas assez de place pour le jour demandé -> proposition d'un autre jour
 
-
-
+***
+#Diagrammes
+##Use cases
+###Le client consulte des horaires
+[lien](https://www.draw.io/#G0B2eRcIShAJdcdWVhUWRmU3Y1ckE)
