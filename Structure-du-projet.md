@@ -7,7 +7,7 @@ Il peut effectuer deux types de requêtes :
 ##Consulter les disponibilités (à vérifier)
 Le client utilise la requête suivante : "C 1 7"  
 C : argument de consultation  
-1 : jour demandé, 1 pour le jour d'aujourd'hui, 2 pour demain...   
+1 : jour demandé, 0 pour le jour d'aujourd'hui, 1 pour demain...   
 7 : le nombre de places demandées  
 
 Le résultat est affiché sur la console.
@@ -15,7 +15,7 @@ Le résultat est affiché sur la console.
 ##Réserver des places
 Le client utilise la requête suivant : "R 1 4"  
 R : argument de réserve ration  
-1 : réservation pour le jour, ici 1 pour le jour d’aujourd’hui, 2 pour demain ...   
+1 : réservation pour le jour, ici 0 pour le jour d’aujourd’hui, 1 pour demain ...   
 4 : le nombre de place demandées, ici 4    
 
 Le résultat est alors afficher sur la console, deux possibilités :
