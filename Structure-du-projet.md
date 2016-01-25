@@ -56,6 +56,10 @@ Retour avec erreur :
 * nombre de places inconnu (nb_place<=0 et nb_place mal formaté) 
 * pas assez de place pour le jour demandé -> proposition d'un autre jour
 
+#Communication Serveur - Client
+Le serveur et le client communiquent avec une mémoire partagée (shmat, shmput, shmget)  
+Plusieurs clients peuvent être lancés en même temps sans gêner le bon fonctionnement du serveur
+
 ***
 #Diagrammes
 ##Use cases
