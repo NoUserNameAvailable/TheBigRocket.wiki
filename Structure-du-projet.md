@@ -7,14 +7,14 @@ Il peut effectuer deux types de requêtes :
 ##Consulter les disponibilités (à vérifier)
 Le client utilise la requête suivante : "C 1"  
 C : argument de consultation  
-1 : jour demandé  (1 pour le jour d'aujourd'hui, 2 pour le jour suivant ...)  
+1 : jour demandé  (0 pour le jour d'aujourd'hui, 1 pour le jour suivant ...)  
 
 Le résultat est affiché sur la console.
 
 ##Réserver des places
 Le client utilise la requête suivante : "R 1 4"  
 R : argument de réservation  
-1 : réservation pour le jour (1 pour le jour d’aujourd’hui, 2 pour le jour suivant ...)   
+1 : réservation pour le jour (0 pour le jour d’aujourd’hui, 1 pour le jour suivant ...)   
 4 : le nombre de places demandées, ici 4    
 
 Le résultat est alors affiché sur la console, deux possibilités :
@@ -25,6 +25,7 @@ Le résultat est alors affiché sur la console, deux possibilités :
 ***
 
 #Serveur
+Le serveur possède une structure de données,  avec la taille et un tableau contenant le jour et le nombre de places pour chaque horaire de ce jour.  
 Le serveur est utilisé pour répondre aux sollicitations du client.
 Il faut qu'il écoute les communications.
 
