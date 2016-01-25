@@ -1,24 +1,23 @@
 #Client
 un client est représenté à travers une console de commande. 
 Il peut effectuer deux types de requêtes :
-* consulter les disponibilité pour un jour donné
+* consulter les disponibilités pour un jour donné
 * réserver des places pour un jour donné
 
 ##Consulter les disponibilités (à vérifier)
-Le client utilise la requête suivante : "C 1 7"  
+Le client utilise la requête suivante : "C 1"  
 C : argument de consultation  
-1 : jour demandé, 0 pour le jour d'aujourd'hui, 1 pour demain...   
-7 : le nombre de places demandées  
+1 : jour demandé  (1 pour le jour d'aujourd'hui, 2 pour le jour suivant ...)  
 
 Le résultat est affiché sur la console.
 
 ##Réserver des places
-Le client utilise la requête suivant : "R 1 4"  
-R : argument de réserve ration  
-1 : réservation pour le jour, ici 0 pour le jour d’aujourd’hui, 1 pour demain ...   
-4 : le nombre de place demandées, ici 4    
+Le client utilise la requête suivante : "R 1 4"  
+R : argument de réservation  
+1 : réservation pour le jour (1 pour le jour d’aujourd’hui, 2 pour le jour suivant ...)   
+4 : le nombre de places demandées, ici 4    
 
-Le résultat est alors afficher sur la console, deux possibilités :
+Le résultat est alors affiché sur la console, deux possibilités :
 * réservation valide et précision des horaires
 * réservation impossible
 
@@ -45,11 +44,11 @@ Retour avec erreur :
 Le serveur s'attend à recevoir : "R 1 5"  
 Le serveur va créer un fils qui va être chargé de réserver les places et de retourner les horaires des fusées réservées pour le client.  
 Retour attendu :  
-* date et heure par fusée et nombre de place
+* date et heure par fusée et nombre de places
 ```
 Places réservées pour le jour 1:
-Fusee 8h : 3 places
-Fusse 12h : 2 places
+Fusée 8h : 3 places
+Fusée 12h : 2 places
 ```
 Retour avec erreur :  
 * date inconnue (date<=0 ou date>date_max)
