@@ -48,8 +48,7 @@ Retour attendu :
 * date et heure par fusée et nombre de places
 ```
 Places réservées pour le jour 1:
-Fusée 8h : 3 places
-Fusée 12h : 2 places
+Places réservées pour l'horaire 8h : 5 (navette complète) 
 ```
 Retour avec erreur :  
 * date inconnue (date<=0 ou date>date_max)
