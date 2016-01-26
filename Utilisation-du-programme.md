@@ -8,3 +8,14 @@ Entrer une chaîne de caractère sous la forme "C x" où 'x' est le jour souhait
 
 #Réservation
 Entrer une chaîne de caractère sous la forme "R x y" où 'x' est le jour souhaité et 'y' le nombres de places que l'on veut réserver  
+
+#Cas d'utilisation
+Lancer le serveur  
+Lancer un client  
+Ecrire sur le client C 1  
+Affichage du résultat sur la fenêtre du client  
+Ecrire sur le client R 1 5  
+Affichage du résultat sur la fenêtre du client  
+Ecrire sur le client C 1  
+Affichage du résultat sur la fenêtre du client  
+Ecrire sur le client R 1 12  
