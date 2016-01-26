@@ -57,13 +57,13 @@ Retour avec erreur :
 * pas assez de place pour le jour demandé -> proposition d'un autre jour
 
 ##Structure de données
-```struct Array {
+``struct Array {
     int ** array;
     size_t used;
     size_t size;
 };
 typedef struct Array Array;
- ```
+ ``
 Une structure permet de gérer la taille et le tableau.  
 Exemple de tableau : [[0, 8, 14, 14, 8, 8], [1, 8, 14, 14, 8, 8]]  
 Le premier nombre (0 dans le premier tableau) décrit le numéro du jour, et les nombres suivants décrivent le nombre de places disponibles pour chaque horaire.  
