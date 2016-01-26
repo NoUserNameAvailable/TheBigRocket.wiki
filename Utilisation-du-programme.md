@@ -19,3 +19,6 @@ Affichage du résultat sur la fenêtre du client
 Ecrire sur le client C 1  
 Affichage du résultat sur la fenêtre du client  
 Ecrire sur le client R 1 12  
+Affichage du résultat sur la fenêtre du client  
+Ecrire sur le client C 1  
+Affichage du résultat sur la fenêtre du client  
