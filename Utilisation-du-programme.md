@@ -8,6 +8,7 @@ Entrer une chaîne de caractère sous la forme "C x" où 'x' est le jour souhait
 
 #Réservation
 Entrer une chaîne de caractère sous la forme "R x y" où 'x' est le jour souhaité et 'y' le nombres de places que l'on veut réserver  
+Le client peut réserver des places dans les 4999 jours, et demander des places dans une limite de 999.  
 
 #Cas d'utilisation
 Lancer le serveur  
