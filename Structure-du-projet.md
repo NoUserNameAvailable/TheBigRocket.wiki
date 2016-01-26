@@ -76,4 +76,6 @@ On utilise la même méthode de réservation que celle développée dans la vers
 
 #Communication Serveur - Client
 Le serveur et le client communiquent avec une mémoire partagée (shmat, shmput, shmget)  
-Plusieurs clients peuvent être lancés en même temps sans gêner le bon fonctionnement du serveur
+Plusieurs clients peuvent être lancés en même temps sans gêner le bon fonctionnement du serveur.  
+L'avantage est que le serveur est facilement en écoute des messages envoyés par le client.  
+L'inconvénient est que le client et le serveur doivent tous les deux avoir la même id de mémoire partagée.  
