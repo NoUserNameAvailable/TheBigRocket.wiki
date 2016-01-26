@@ -1,5 +1,10 @@
 #Lancement du programme
-Lancer les deux exécutables : serveur et client  
+Une fois les fichiers compilés via le makefile, lancer les deux exécutables : serveur et client  
+Pour le serveur fork : ./serveur2.o  
+Pour le serveur thread : ./serveur2_thread.o
+Pour le client : ./client2.o  
+
+Attention, le serveur fork et le serveur thread ne peuvent pas être lancés en même temps.  
 
 Le serveur reste en attente  
 
