@@ -56,6 +56,24 @@ Retour avec erreur :
 * nombre de places inconnu (nb_place<=0 et nb_place mal formaté) 
 * pas assez de place pour le jour demandé -> proposition d'un autre jour
 
+##Structure de données
+```struct Array {
+    int ** array;
+    size_t used;
+    size_t size;
+};
+typedef struct Array Array;
+ ```
+Une structure permet de gérer la taille et le tableau.  
+Exemple de tableau : [[0, 8, 14, 14, 8, 8], [1, 8, 14, 14, 8, 8]]  
+Le premier nombre (0 dans le premier tableau) décrit le numéro du jour, et les nombres suivants décrivent le nombre de places disponibles pour chaque horaire.  
+
+##Fork
+Chaque requête envoyée par le client, le serveur fait un fork, et le fils traite la requête.
+
+##Thread
+Même fonctionnement que le fork, sauf que le serveur crée un thread.  
+
 #Communication Serveur - Client
 Le serveur et le client communiquent avec une mémoire partagée (shmat, shmput, shmget)  
 Plusieurs clients peuvent être lancés en même temps sans gêner le bon fonctionnement du serveur
